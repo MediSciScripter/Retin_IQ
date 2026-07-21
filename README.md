@@ -1,4 +1,4 @@
-# Retinal-image-analysis
+# Retin_IQ
 _____
 #
 ABOUT:
