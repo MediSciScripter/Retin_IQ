@@ -14,7 +14,7 @@ TROUBLESHOOTING:
 For all questions, suggestions, bug reports, and problems related to the Lusca_retina, please feel free to contact: iva.simunic@mef.hr or iva.simunic25@gmail.com.
 #
 CITATION: 
-
+If you use RetinIQ for your research, please be so kind to cite our publication: “RetinIQ, a machine learning tool for retinal vascular analysis in experimental smartphone-based ophthalmoscopy and clinical angiography”.
 #
 LICENSE:
 This program is free software; you can redistribute it and/or modify it. This program is supplied in the hope that it will be useful. It is provided without any warranty, not even the implicit warranty of merchantability or fitness for a particular purpose.
